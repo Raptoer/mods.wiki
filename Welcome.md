@@ -4,8 +4,10 @@ This mod has NOT been tested for campaign compatibility, nor for compatibility o
 
 Known issues:
 
-AI might refuse to move to cover
-AI might charge instead of moving to cover
+AI might refuse to move to cover  
+
+AI might charge instead of moving to cover  
+
 AI within a group don't move to the closest piece of cover
 
 
