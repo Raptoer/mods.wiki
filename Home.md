@@ -10,6 +10,7 @@ Known issues:
 AI might refuse to move to cover  
 AI might charge instead of moving to cover  
 AI within a group don't move to the closest piece of cover  
+AI sometimes don't realize they've reached their cover. (This one I can actually fix)  
 
 Things I might consider attempting to add:
 
