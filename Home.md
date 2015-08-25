@@ -14,7 +14,7 @@ AI might be somewhat cowardly now
 AI sometimes don't realize they've reached their cover. (will fix)  
 AI no longer man static weapons (will fix)  
 AI will only SAD a single location (will fix)  
-AI might have their wp locked forever (will fix)
+AI might have their wp locked forever (will fix)  
 AI might not accept perfectly good cover if they know where the enemy is (will fix)
 
 Things I might consider attempting to add:
