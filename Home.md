@@ -7,14 +7,14 @@ Headless clients
 
 Known issues:
 
-AI might refuse to move to cover
-AI might charge instead of moving to cover
-AI within a group don't move to the closest piece of cover
+AI might refuse to move to cover  
+AI might charge instead of moving to cover  
+AI within a group don't move to the closest piece of cover  
 
 Things I might consider attempting to add:
 
 "Stunning": AIs who take explosive damage will stop firing for a period of time dependent on the damage the explosion caused.
 
 
-Things I wish I could change:
+Things I wish I could change:  
 Complete overhaul of AI vision. Sadly it is inside the engine and would be a major pain to alter without access to the source.
