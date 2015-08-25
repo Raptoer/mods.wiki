@@ -10,7 +10,12 @@ Known issues:
 AI might refuse to move to cover  
 AI might charge instead of moving to cover  
 AI within a group don't move to the closest piece of cover  
-AI sometimes don't realize they've reached their cover. (This one I can actually fix)  
+AI might be somewhat cowardly now  
+AI sometimes don't realize they've reached their cover. (will fix)  
+AI no longer man static weapons (will fix)  
+AI will only SAD a single location (will fix)  
+AI might have their wp locked forever (will fix)
+AI might not accept perfectly good cover if they know where the enemy is (will fix)
 
 Things I might consider attempting to add:
 
