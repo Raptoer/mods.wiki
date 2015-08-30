@@ -11,15 +11,11 @@ AI might refuse to move to cover
 AI might charge instead of moving to cover  
 AI within a group don't move to the closest piece of cover  
 AI might be somewhat cowardly now  
-AI sometimes don't realize they've reached their cover. (will fix)  
 AI no longer man static weapons (will fix)  
-AI will only SAD a single location (will fix)  
-AI might have their wp locked forever (will fix)  
-AI might not accept perfectly good cover if they know where the enemy is (will fix)
 
 Things I might consider attempting to add:
 
-"Stunning": AIs who take explosive damage will stop firing for a period of time dependent on the damage the explosion caused.
+"Stunning": AIs who take explosive damage will stop firing for a period of time dependent on the damage the explosion caused. So far I can only make it so that they will not fire on new targets.
 
 
 Things I wish I could change:  
