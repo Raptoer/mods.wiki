@@ -1,9 +1,9 @@
 Welcome to the pooter's enhanced ASR AI wiki
 
-This mod has NOT been tested for:
-campaign compatibility
-having AIs join under the command of a player
-Headless clients
+This mod has NOT been tested for:  
+campaign compatibility  
+having AIs join under the command of a player  
+Headless clients  
 
 Known issues:
 
