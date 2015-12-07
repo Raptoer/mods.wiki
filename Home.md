@@ -12,6 +12,3 @@ AI might charge instead of moving to cover
 AI within a group don't move to the closest piece of cover  
 AI might be somewhat cowardly now  
 "Can fire" events sometimes monopolize the priority queue, causing AI to ignore cover. (might fix)
-
-
-https://docs.google.com/drawings/d/10o77o40UcMvlhoaKx6WeORvfvjGQdKEg4Pj1GGcRG4g/edit?usp=sharing
